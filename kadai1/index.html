@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+    <meta name="author" content="aaaa">
+    <meta name="keywords" content="html,css,jabascript">
+    <title>大学生のための情報・デジタルリテラシー</title>
+    <style>
+        body {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            font-family: sans-serif;
+            background-color: #f9f9f9;
+        }
+        .profile-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .card h3 { margin-top: 0; color: #333; border-bottom: 2px solid #ddd; }
+        
+        .links { margin-top: 30px; text-align: center; }
+
+        @media (max-width: 600px) {
+            .profile-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>大学生のための情報・デジタルリテラシー課題</h1>
+    </header>
+    <main>
+        <h2>自己紹介</h2>
+        
+        <div class="profile-grid">
+            <div class="card">
+                <h3>名前</h3>
+                <p>松田空良</p>
+            </div>
+            <div class="card">
+                <h3>出身</h3>
+                <p>佐賀県</p>
+            </div>
+            <div class="card">
+                <h3>趣味</h3>
+                <p>野球、ダーツ</p>
+            </div>
+        </div>
+
+        <div class="links">
+            <p>↓趣味については下のリンクから！</p>
+            <p><a href="../kadai1/bb.html" target="_self">野球編</a></p>
+            <p><a href="../kadai1/darts.html" target="_self">ダーツ編</a></p>
+        </div>
+    </main>
+    <footer>
+        Copyright &copy;Matsuda Sora,All Rights Reserved.
+    </footer>
+</body>
+</html>
