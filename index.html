@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>無限クリッカー</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1e1e2f, #2d2b55);
+            color: #ffffff;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            width: 90%;
+            max-width: 400px;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: 2px;
+            color: #a2a8d3;
+        }
+
+        .counter {
+            font-size: 4rem;
+            font-weight: bold;
+            margin: 1.5rem 0;
+            color: #38ef7d;
+            text-shadow: 0 0 20px rgba(56, 239, 125, 0.4);
+            word-break: break-all;
+        }
+
+        .click-btn {
+            width: 100%;
+            padding: 1.2rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #ffffff;
+            background: linear-gradient(45deg, #11998e, #38ef7d);
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(56, 239, 125, 0.3);
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
+            user-select: none;
+        }
+
+        .click-btn:active {
+            transform: scale(0.95);
+            box-shadow: 0 4px 10px rgba(56, 239, 125, 0.2);
+        }
+
+        .reset-btn {
+            margin-top: 1.5rem;
+            background: transparent;
+            border: 1px solid #ff4b2b;
+            color: #ff4b2b;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .reset-btn:hover {
+            background: #ff4b2b;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CLICK COUNTER</h1>
+        <div id="count" class="counter">0</div>
+        <button id="clickBtn" class="click-btn">CLICK!</button>
+        <button id="resetBtn" class="reset-btn">Reset</button>
+    </div>
+
+    <script>
+        let count = 0;
+        const countDisplay = document.getElementById('count');
+        const clickBtn = document.getElementById('clickBtn');
+        const resetBtn = document.getElementById('resetBtn');
+
+        clickBtn.addEventListener('click', () => {
+            count++;
+            countDisplay.textContent = count.toLocaleString();
+        });
+
+        resetBtn.addEventListener('click', () => {
+            count = 0;
+            countDisplay.textContent = count;
+        });
+    </script>
+</body>
+</html>
